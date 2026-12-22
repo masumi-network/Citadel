@@ -51,7 +51,7 @@ server = [
     "pillow>=13.0.0,<14.0.0",
     "pydantic>=2.10.5,<3.0.0",
     "pyjwt>=2.15.0,<3.0.0",
-    "pypdf>=6.21.2,<7.0.0",
+    "pypdf>=6.21.2,<8.0.0",
     "python-dotenv>=1.0.1,<2.0.0",
     "qdrant-client==1.19.0",
     "requests>=2.32.0,<3.0.0",
@@ -92,7 +92,7 @@ override-dependencies = [
     # metadata patches so the fixed major releases also work with plain pip.
     "filelock>=4.2.1,<5.0.0",
     "pillow>=13.0.0,<14.0.0",
-    "pypdf>=6.21.2,<7.0.0",
+    "pypdf>=6.21.2,<8.0.0",
     "python-multipart>=0.0.31",
     # Ten CVEs disclosed against 0.59.0 after main last ran CI on 2026-07-24.
     # Pulled in transitively; the highest fix version among them is 0.64.0.
